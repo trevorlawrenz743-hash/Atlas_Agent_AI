@@ -1,6 +1,6 @@
+![atlas](https://github.com/trevorlawrenz743-hash/Atlas_Agent_AI/blob/main/Atlas-1.jpg?raw=true)
 # Atlas Receptionist
 # ATLAS | AI-Powered Receptionist & Intelligent Customer Intake System
-
 **Applied AI · Backend Engineering · Cloud Deployment · Business Process Automation**
 
 ## Project Overview
