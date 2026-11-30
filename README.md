@@ -1,11 +1,94 @@
 # Atlas Receptionist
+# ATLAS | AI-Powered Receptionist & Intelligent Customer Intake System
 
+**Applied AI · Backend Engineering · Cloud Deployment · Business Process Automation**
+
+## Project Overview
+
+ATLAS is a cloud-deployed, AI-powered receptionist designed to automate customer intake and service request management for local home service businesses.
+
+Developed using Python, Flask, Twilio's Voice API, and the OpenAI API, ATLAS combines conversational artificial intelligence with rule-based decision-making to process inbound calls, capture structured customer information, classify service inquiries, and prioritize urgent requests.
+
+The application utilizes a webhook-driven architecture deployed on Render, enabling inbound telephone calls to be processed through a cloud-hosted backend without requiring a locally running server.
+
+ATLAS incorporates a SQLAlchemy database layer designed to support multi-business routing, industry-specific configurations, returning-customer recognition, service request management, and appointment requests.
+
+The project demonstrates the practical application of artificial intelligence, relational database design, backend software engineering, third-party API integration, and cloud deployment to address real-world business challenges.
+
+## Business Problem
+
+Local service businesses frequently encounter operational challenges related to missed calls, repetitive customer intake, inconsistent documentation, and the identification of urgent service requests.
+
+ATLAS was developed to address these challenges through:
+
+- Automated inbound call handling.
+- Standardized customer information collection.
+- Intelligent service inquiry classification.
+- Emergency detection and request prioritization.
+- Structured customer and service request management.
+- Automated business email notifications.
+
+## Core Capabilities
+
+### Intelligent Customer Intake
+
+- Processes inbound telephone calls through Twilio's Voice API.
+- Captures caller names, phone numbers, service addresses, issue descriptions, urgency levels, and preferred follow-up times.
+- Provides voice-based customer interaction through text-to-speech technology.
+- Combines AI-driven classification with predefined business rules.
+
+### Multi-Business Architecture
+
+- Supports business-specific configurations through a SQLAlchemy database layer.
+- Routes inbound calls based on the receiving Twilio phone number.
+- Supports industry-specific profiles for HVAC, plumbing, roofing, electrical, and general service businesses.
+- Provides a foundation for returning-customer recognition and service request history.
+
+### Data Management & Notifications
+
+- Supports relational storage of customer and service request information.
+- Generates completed-call transcript files.
+- Delivers completed-call summaries through configurable SMTP email notifications.
+- Supports SQLite for local development and PostgreSQL configuration for cloud environments.
+
+### Cloud Deployment
+
+- Successfully deployed on Render.
+- Integrates Twilio Voice API through HTTPS webhooks.
+- Utilizes Gunicorn as the application server for the documented Render deployment configuration.
+- Manages sensitive credentials through environment variables.
+
+## Technology Stack
+
+| Technology | Application |
+|---|---|
+| Python | Core application and business logic |
+| Flask | Backend framework and webhook endpoints |
+| OpenAI API | Conversational AI and inquiry classification |
+| Twilio Voice API | Inbound telephony integration |
+| SQLAlchemy | Object-relational mapping and database access |
+| SQLite | Local database development |
+| PostgreSQL | Supported cloud database configuration |
+| Render | Cloud application hosting |
+| Gunicorn | Application server |
+| SMTP | Automated business email notifications |
+| Git & GitHub | Version control and source code management |
+
+## Project Status
+
+**Cloud-deployed prototype — active development**
+
+ATLAS has progressed beyond local development to cloud deployment with integrated telephony and AI capabilities.
+
+Current development priorities include expanding database-backed customer management, improving multi-business functionality, implementing database migrations, and integrating external calendar providers for confirmed appointment scheduling.
+
+Appointment requests are currently captured as customer preferences rather than confirmed bookings.
 Atlas is a Flask/Twilio AI receptionist prototype for local service businesses.
 
 Current capabilities:
 
 - Answers inbound Twilio calls.
-- Uses a British male TTS voice by default.
+- Uses a female TTS voice by default.
 - Captures caller name, phone, service address, issue, urgency, and preferred follow-up time.
 - Sends a completed-call email notification to the business when SMTP settings are configured.
 - Saves completed calls to local transcript files.
