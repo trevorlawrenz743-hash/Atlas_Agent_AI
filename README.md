@@ -57,7 +57,7 @@ ATLAS was developed to address these challenges through:
 - Integrates Twilio Voice API through HTTPS webhooks.
 - Utilizes Gunicorn as the application server for the documented Render deployment configuration.
 - Manages sensitive credentials through environment variables.
-
+![Atlas](https://raw.githubusercontent.com/trevorlawrenz743-hash/Atlas_Agent_AI/ba111c19a601527dd197f50e521b33fdbf212eba/download.svg)
 ## Technology Stack
 
 | Technology | Application |
